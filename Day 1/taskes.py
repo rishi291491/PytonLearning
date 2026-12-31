@@ -12,3 +12,4 @@ print("Hello " + input("whats your name ? ")+ "!")
 name = input("whats your name ?")
 name = "rishi"
 print(name)
+

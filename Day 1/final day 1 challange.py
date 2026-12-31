@@ -1,0 +1,6 @@
+print("Welcome to the band name generator")
+city_name = input("What is the city you grew up in?")
+print("city_name")
+school_name = input("What was the name of your school?")
+print("school_name")
+print( city_name   + school_name)
